@@ -1,0 +1,22 @@
+# Binaries
+till
+*.exe
+*.test
+
+# Go
+vendor/
+*.out
+
+# Data files
+data/
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
