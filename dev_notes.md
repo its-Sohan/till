@@ -38,3 +38,9 @@ Architecture notes, TUI improvements, SQLite optimization, and receipt printing 
 - Thermal printer ESC/POS command sequences tested with standard 80mm roll.
 - Added automatic cutter command trigger after print buffer flush.
 
+
+<!-- Entry 2026-07-25T16:21:16+06:00 -->
+### Cash Rounding & Currency
+- Rounding to nearest 5 BDT logic verified against edge cases (e.g. 2.4 vs 2.6).
+- Receipt printing reflects true tendered cash and calculated change accurately.
+
