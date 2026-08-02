@@ -56,3 +56,9 @@ Architecture notes, TUI improvements, SQLite optimization, and receipt printing 
 - Rounding to nearest 5 BDT logic verified against edge cases (e.g. 2.4 vs 2.6).
 - Receipt printing reflects true tendered cash and calculated change accurately.
 
+
+<!-- Entry 2026-08-02T17:57:06+06:00 -->
+### SQLite Transactions
+- Implemented WAL mode for SQLite to eliminate locking during high-frequency checkouts.
+- Barcode lookups benchmarked at < 1.2ms with index on `sku_code`.
+
