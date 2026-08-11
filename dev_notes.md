@@ -92,3 +92,9 @@ Architecture notes, TUI improvements, SQLite optimization, and receipt printing 
 - Implemented WAL mode for SQLite to eliminate locking during high-frequency checkouts.
 - Barcode lookups benchmarked at < 1.2ms with index on `sku_code`.
 
+
+<!-- Entry 2026-08-11T19:54:35+06:00 -->
+### SQLite Transactions
+- Implemented WAL mode for SQLite to eliminate locking during high-frequency checkouts.
+- Barcode lookups benchmarked at < 1.2ms with index on `sku_code`.
+
