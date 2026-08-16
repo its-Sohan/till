@@ -116,3 +116,9 @@ Architecture notes, TUI improvements, SQLite optimization, and receipt printing 
 - Reduced render cycles by caching lipgloss table styles.
 - Debounced search query input by 80ms to prevent stuttering on rapid keypresses.
 
+
+<!-- Entry 2026-08-16T18:30:18+06:00 -->
+### Cash Rounding & Currency
+- Rounding to nearest 5 BDT logic verified against edge cases (e.g. 2.4 vs 2.6).
+- Receipt printing reflects true tendered cash and calculated change accurately.
+
