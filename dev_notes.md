@@ -128,3 +128,9 @@ Architecture notes, TUI improvements, SQLite optimization, and receipt printing 
 - Implemented WAL mode for SQLite to eliminate locking during high-frequency checkouts.
 - Barcode lookups benchmarked at < 1.2ms with index on `sku_code`.
 
+
+<!-- Entry 2026-08-18T14:16:08+06:00 -->
+### Hardware Integration Notes
+- Thermal printer ESC/POS command sequences tested with standard 80mm roll.
+- Added automatic cutter command trigger after print buffer flush.
+
