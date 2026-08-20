@@ -140,3 +140,9 @@ Architecture notes, TUI improvements, SQLite optimization, and receipt printing 
 - Thermal printer ESC/POS command sequences tested with standard 80mm roll.
 - Added automatic cutter command trigger after print buffer flush.
 
+
+<!-- Entry 2026-08-20T14:19:51+06:00 -->
+### Hardware Integration Notes
+- Thermal printer ESC/POS command sequences tested with standard 80mm roll.
+- Added automatic cutter command trigger after print buffer flush.
+
